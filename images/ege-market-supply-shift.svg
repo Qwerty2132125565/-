@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="370" viewBox="0 0 520 370">
+<title>График к заданию: изменение предложения на рынке авокадо</title>
+<rect width="520" height="370" fill="white"/>
+<path d="M66 44V310H468 M60 52l6-9 6 9 M460 304l9 6-9 6" fill="none" stroke="#1b2634" stroke-width="2.5"/>
+<path d="M112 87L420 279 M171 278L416 95 M88 278L333 95" fill="none" stroke="#253d64" stroke-width="3.2" stroke-linecap="round"/>
+<g fill="#1b2634" font-family="sans-serif" font-size="24" font-weight="600"><text x="44" y="46">P</text><text x="473" y="316">Q</text><text x="422" y="94">S</text><text x="337" y="94">S₁</text><text x="431" y="290">D</text></g>
+</svg>
