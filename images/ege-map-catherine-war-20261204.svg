@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-labelledby="title">
+<title id="title">Схема военных действий в Северном Причерноморье</title>
+<defs>
+ <pattern id="vert" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M2 0v8" stroke="#67472f" stroke-width="1.5"/></pattern>
+ <pattern id="horiz" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 2h8" stroke="#567050" stroke-width="1.5"/></pattern>
+ <marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#832c26"/></marker>
+ <marker id="navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#17486b"/></marker>
+ <g id="battle" stroke="#352d25" stroke-width="2.8" stroke-linecap="round"><path d="m-5-5 10 10m0-10-10 10"/></g>
+ <g id="city"><circle r="3.5" fill="#fffdf3" stroke="#28221d" stroke-width="1.8"/></g>
+</defs>
+<rect width="1000" height="700" fill="#ede5cf"/>
+<!-- The sea basins, headlands and rivers are drawn independently; spatial positions are schematic. -->
+<path fill="#dbeaf2" stroke="#355b6b" stroke-width="2.5" d="M286 347 Q307 333 329 332 L356 316 382 308 394 317 441 318 451 327 482 327 511 319 533 311 557 314 574 326 576 340 562 349 553 364 569 379 580 401 609 405 632 396 656 375 684 370 705 346 722 348 722 363 713 385 740 389 759 405 780 417 817 453 866 484 900 503 930 507 961 526 998 529 L998 613H136 Q141 602 151 585 L154 569 170 541 183 516 194 497 190 471 207 451 213 432 227 411 245 397 266 387 267 368Z"/>
+<path fill="#dbeaf2" stroke="#355b6b" stroke-width="2.5" d="M722 350 708 332 687 326 664 308 670 296 696 297 710 284 729 284 742 270 764 268 774 258 797 258 827 245 850 253 837 267 817 275 810 285 794 303 796 321 786 331 760 329 739 343 737 355 725 366 720 363Z"/>
+<path fill="#dbc59b" d="M450 327 470 313 514 304 553 273 575 255 615 261 643 274 649 302 662 293 670 296 664 308 687 326 708 332 722 348 705 346 684 370 656 375 632 396 609 405 580 401 569 379 553 364 562 349 576 340 574 326 557 314 533 311 511 319 482 327Z M739 343 760 329 786 331 796 321 830 320 860 348 907 356 954 375 998 398 998 411 966 402 928 413 900 401 870 410 833 390 800 403 771 397 759 405 740 389 713 385 722 363 725 366 737 355Z"/>
+<path fill="url(#vert)" stroke="#825f42" stroke-width="1.4" d="M450 327 470 313 514 304 553 273 575 255 615 261 643 274 649 302 662 293 670 296 664 308 687 326 708 332 722 348 705 346 684 370 656 375 632 396 609 405 580 401 569 379 553 364 562 349 576 340 574 326 557 314 533 311 511 319 482 327Z M739 343 760 329 786 331 796 321 830 320 860 348 907 356 954 375 998 398 998 411 966 402 928 413 900 401 870 410 833 390 800 403 771 397 759 405 740 389 713 385 722 363 725 366 737 355Z"/>
+<path fill="url(#horiz)" stroke="#4d6046" stroke-width="1.6" d="M284 214 307 207 337 212 365 233 373 263 387 283 394 309 382 308 356 316 329 332 308 332 312 302 301 276 291 249Z"/>
+<g fill="none" stroke="#47798b" stroke-width="2.2">
+ <path d="M102 32 115 56 152 58 175 78 198 82 206 103 220 121 220 143 242 160 257 185 273 191 284 214 291 249 301 276 312 302 308 332 286 347"/>
+ <path d="M261 55 Q285 72 271 94 Q293 101 300 120 Q322 125 319 148 L341 172 349 201 365 233 373 263 387 283 394 313"/>
+ <path d="M584 39 559 66 532 67 510 92 511 128 533 151 528 179 505 194 498 225 474 243 461 268 438 276 427 301 402 313 394 317"/>
+ <path d="M998 411 966 402 928 413 900 401 870 410 833 390 800 403 771 397 759 405"/>
+ <path d="M996 188 973 197 953 189 930 207 909 202 893 230 869 234 850 253"/>
+ <path d="M42 352 72 363 97 387 120 400 153 394 179 380 205 379 216 361 244 350 267 357 286 347 M216 361 226 380 245 397"/>
+ <path d="M133 132 147 156 144 178 165 200 162 226 182 242 179 275 199 301 203 329 216 361"/>
+</g>
+<g fill="#385e6f" font-family="system-ui,sans-serif" font-size="17" font-style="italic">
+ <text x="231" y="156" transform="rotate(57 231 156)">Днестр</text><text x="303" y="156" transform="rotate(59 303 156)">Южный Буг</text><text x="491" y="210" transform="rotate(-59 491 210)">Днепр</text>
+ <text x="103" y="380">Дунай</text><text x="144" y="209" transform="rotate(72 144 209)">Прут</text>
+ <text x="725" y="317" font-size="15">Азовское море</text><text x="424" y="513" font-size="29" letter-spacing="3">ЧЁРНОЕ МОРЕ</text>
+</g>
+<g fill="none" stroke="#832c26" stroke-width="3.6" marker-end="url(#red)">
+ <path d="M204 105Q172 143 172 220"/><path d="M243 174Q271 201 282 250Q284 286 276 323"/>
+ <path d="M353 175Q333 216 365 285"/><path d="M169 224Q149 274 174 330"/>
+ <path d="M272 326Q256 344 231 353"/><path d="M230 352Q199 353 194 342"/>
+</g>
+<g fill="none" stroke="#17486b" stroke-width="3.1" stroke-dasharray="9 6" marker-end="url(#navy)">
+ <path d="M583 401Q524 360 450 346"/><path d="M582 414Q418 466 210 507"/>
+ <path d="M607 413Q682 439 757 420"/>
+</g>
+<g fill="#322e28" font-size="16" font-family="system-ui,sans-serif">
+ <use href="#city" x="170" y="234"/><text x="115" y="235">Яссы</text>
+ <use href="#city" x="227" y="204"/><text x="205" y="190">Бендеры</text>
+ <use href="#city" x="347" y="298"/><text x="304" y="287">Хаджибей</text>
+ <use href="#city" x="434" y="294"/><text x="437" y="291">Херсон</text>
+ <use href="#battle" x="371" y="313"/><text x="321" y="332">Очаков</text>
+ <use href="#battle" x="440" y="349"/><path d="m430 339 33-5" stroke="#574836" stroke-width="2"/><text x="451" y="367">о. Тендра</text>
+ <use href="#battle" x="158" y="337"/><text x="90" y="330">Рымник</text>
+ <use href="#city" x="159" y="548"/><text x="104" y="548">Варна</text>
+ <use href="#city" x="600" y="290"/><text x="581" y="281">Перекоп</text>
+ <use href="#city" x="697" y="378"/><text x="658" y="399">Керчь</text>
+ <use href="#city" x="818" y="431"/><text x="830" y="436">Анапа</text>
+</g>
+<g stroke="#3b2e24" stroke-width="1.8" fill="#fffdf4">
+ <use href="#battle" x="229" y="353"/><path d="M229 353l11-22"/><circle cx="244" cy="320" r="13"/>
+ <use href="#battle" x="187" y="510"/><path d="M187 510l24 16"/><circle cx="222" cy="534" r="13"/>
+ <use href="#city" x="576" y="392"/><path d="M576 392l-18 17"/><circle cx="548" cy="417" r="13"/>
+</g>
+<g fill="#231c16" font-weight="700" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle">
+ <text x="244" y="326">1</text><text x="222" y="540">2</text><text x="548" y="423">3</text>
+</g>
+<path d="M32 79V33m-8 12 8-12 8 12" fill="none" stroke="#281e17" stroke-width="1.8"/><text x="25" y="23" font-size="14" font-family="system-ui,sans-serif">С</text>
+<rect x="1" y="613" width="998" height="86" fill="#f8f2e4" stroke="#544739" stroke-width="1.3"/>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#322e28">
+ <path d="M28 643h37" fill="none" stroke="#832c26" stroke-width="3.5" marker-end="url(#red)"/><text x="79" y="649">Действия русских войск</text>
+ <path d="M28 672h37" fill="none" stroke="#17486b" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#navy)"/><text x="79" y="678">Походы русского флота</text>
+ <use href="#battle" x="324" y="644"/><text x="340" y="649">Места сражений</text>
+ <use href="#city" x="324" y="673"/><text x="340" y="678">Города и крепости</text>
+ <rect x="524" y="631" width="24" height="17" fill="url(#vert)" stroke="#67472f"/><text x="558" y="645">В составе Российской империи к началу войны</text>
+ <rect x="524" y="660" width="24" height="17" fill="url(#horiz)" stroke="#4d6046"/><text x="558" y="674">Территория, перешедшая к России после войны</text>
+</g>
+<rect x="1" y="1" width="998" height="698" fill="none" stroke="#544739" stroke-width="1.3"/>
+</svg>

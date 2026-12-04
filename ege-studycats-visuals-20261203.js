@@ -7,6 +7,7 @@
     "sc-pugachev": "ege-map-pugachev.webp", // Public exam task 26048, 2020
     "sc-acquisitions": "ege-map-eighteenth-century.webp", // co8a history20200914proba1otvet, p. 5
     "sc-turkmenchay": "ege-map-turkmenchay.webp", // ppt-online 1046169, slide 59
+    "sc-catherine-war": "ege-map-catherine-war-20261204.svg", // Independent schematic; markers fit source tasks 25–28.
     "sc-savings": "ege-chart-savings.webp", // Repet public FIPI task 74830
     "sc-market-supply": "ege-market-supply-shift.svg",
     "sc-market-demand": "ege-market-demand-shift.svg"
@@ -28,7 +29,8 @@
     "14a9c015-53fd-438b-bd01-8fbb8297c672": {12: "", 13: "", 14: "", 15: ""},
     "1bdff8ac-c0d1-492a-93eb-b1d7a4fb5f79": {
       21: "sc-pugachev", 22: "sc-pugachev", 23: "sc-pugachev", 24: "sc-pugachev",
-      25: "", 26: "", 27: "", 28: "", 29: "sc-acquisitions", 30: "sc-acquisitions"
+      25: "sc-catherine-war", 26: "sc-catherine-war", 27: "sc-catherine-war",
+      28: "sc-catherine-war", 29: "sc-acquisitions", 30: "sc-acquisitions"
     },
     "4bbd5e72-a2de-4ab8-a9d2-bd2bd39d419c": {2: "sc-market-supply", 3: "sc-market-demand"},
     "f3a804a2-caf4-49bd-970c-91e3110ea820": {5: "sc-savings"}
@@ -44,6 +46,11 @@
       const image = entries[match[1]];
       if (image) {
         question.image = image;
+        if (image === "sc-catherine-war" && (match[1] === "25" || match[1] === "27")) {
+          // StudyCats included multiple accepted answers in one comma-separated field.
+          question.aliases = [...new Set(question.aliases.flatMap(value => value.split(",").map(s => s.trim()).filter(Boolean)))];
+          if (match[1] === "25") question.aliases.push("Екатерина II", "Екатерина 2", "Екатерина");
+        }
         if (image === "sc-savings") {
           question.bodyHtml = question.bodyHtml.replace("<p>(диаграмма — см. в тесте на платформе)</p>", "");
         }
