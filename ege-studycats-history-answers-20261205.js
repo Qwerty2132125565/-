@@ -38,13 +38,22 @@
     "ПЕРСИЯ"
   ]
 }));
+  const roman = new Map([
+    ["sc-91f8f216-0358-4f52-baa6-d85db635d049", "Екатерина II"],
+    ["sc-91852bf5-b7bb-4315-a073-ebb93443c41d", "Наполеон I"],
+    ["sc-829cae9e-d0c4-4cba-886a-477184c58af8", "Николай I"],
+    ["sc-573b6206-f763-4d14-9615-736336b49a15", "Николай I"]
+  ]);
   for (const test of window.EGE_TESTS || []) {
     if (test.subject !== "history") continue;
     for (const q of test.questions || []) {
       const expected = variants.get(q.id);
       if (q.type !== "short" || !expected || q.aliases?.length !== 1) continue;
       const previous = q.aliases[0].split(",").map(value => value.trim());
-      if (previous.length === expected.length && previous.every((value,i) => value === expected[i])) q.aliases = expected;
+      if (previous.length === expected.length && previous.every((value,i) => value === expected[i])) {
+        const alternative = roman.get(q.id);
+        q.aliases = alternative ? [...expected, alternative] : expected;
+      }
     }
   }
 })();
