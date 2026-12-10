@@ -423,8 +423,9 @@
     const questions=rows.flatMap((row,i)=>{
       if(written){
         const [n,question,hint,rubric,ctx]=row;
-        if(ctx==="stamp"||ctx==="portraits")return [];
-        const bodyHtml=(ctx==="global"?globalText:ctx==="alex"?alexText:"")+p(question);
+        if(ctx==="portraits")return [];
+        const stamp=ctx==="stamp"?'<figure style="margin:1rem 0"><img src="./images/history-source-16.jpg" width="360" alt="Почтовая марка СССР, 40 копеек. Надписи: «Г. В. Плеханов», «Выдающийся русский марксист», «100 лет со дня рождения», 1856–1956." style="display:block;width:360px;max-width:100%;height:auto"></figure>':"";
+        const bodyHtml=(ctx==="global"?globalText:ctx==="alex"?alexText:"")+p(question)+stamp;
         return [{id:id+"-q"+n,subject,section,topic,q:"Задание "+n,sourceLabel:"StudyCats · задание "+n,type:"written",bodyHtml,hint,answer:rubric,rubric,ex:"Сверьте ответ с образцом и критериями. Допустимы другие исторически верные формулировки."}];
       }
       const [type,answer,a,b,hint,extra]=row, n=i+1;
@@ -458,7 +459,7 @@
   const rubric="Письменные ответы сверяются с образцом и критериями.";
   add(["cde28ec8-770f-4da6-aa65-ee17da44239f","history",thought,18,1,short,hist,"24 задания с автопроверкой: народничество, общественные движения, хронология и работа с источниками.",checked,[histVideo]],input.history);
   add(["840c6a63-85c6-4721-a340-1e329eeebd1a","history",a2,17,2,long,hist,"6 письменных заданий: работа с источником, реформы, внешняя политика и историческое сравнение.",rubric,[histVideo,warVideo]],input.alex,true);
-  add(["0f6f881b-c599-4df2-9395-48fe4e17ba3b","history",thought,18,2,long,hist,"3 письменных задания: народничество, последствия судебного дела и исторические аргументы. №16–17 пока не включены: нужны два изображения.","№16–17 не опубликованы: в источнике не загрузились марка и портреты. "+rubric,[histVideo]],input.thought,true);
+  add(["0f6f881b-c599-4df2-9395-48fe4e17ba3b","history",thought,18,2,long,hist,"4 письменных задания: работа с маркой, народничество, последствия судебного дела и исторические аргументы. №17 пока не включено: нужен набор пронумерованных портретов.","Для №16 использован другой скан той же почтовой марки (Wikimedia Commons). №17 не опубликовано: в источнике не загрузились портреты. "+rubric,[histVideo]],input.thought,true);
   add(["41f23297-5c82-4ad8-9203-9732a5ac3e31","social",global,21,1,base,civics,"15 заданий с автопроверкой: прогресс и регресс, глобализация и мировые проблемы.",checked,socialVideos],input.social);
   add(["6d9bb17a-2af3-44cc-ad9b-fc2bc51361de","social",global,21,2,long,civics,"4 письменных задания: анализ текста, признаки глобальных проблем, критерии прогресса и развёрнутые примеры.",rubric,socialVideos],input.global,true);
 })();
