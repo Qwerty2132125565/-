@@ -952,8 +952,10 @@ const tests = window.EGE_TESTS;
 if (!Array.isArray(tests)) return;
 for (const {test, video} of entries) {
   if (tests.some(item => item.id === test.id)) continue;
-  const essay = tests.findIndex(item => item.subject === "russian" && item.topic === "Сочинение · Письменная практика");
-  tests.splice(essay < 0 ? tests.length : essay, 0, test);
+  const previous = test.topicOrder === 19
+    ? tests.findIndex(item => item.subject === "russian" && item.id === "russian-nov15-3")
+    : tests.findIndex(item => item.id === entries[0].test.id);
+  tests.splice(previous < 0 ? tests.length : previous + 1, 0, test);
   const lessons = window.EGE_VIDEO_LESSONS?.byTest;
   if (lessons) lessons[test.id] = [video];
 }
